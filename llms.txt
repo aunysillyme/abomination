@@ -1,0 +1,11 @@
+# Abomination
+
+> Live multiplayer party game and icebreaker: confess food crimes privately on your phone, hear an AI host roast the room, and vote in group chat.
+
+Live app: https://aunysillyme.github.io/abomination/
+
+## Overview
+
+- [README](https://github.com/aunysillyme/abomination/blob/main/README.md): Rules, API endpoints, design notes, and common questions.
+- [Frontend source](https://github.com/aunysillyme/abomination/blob/main/index.html): Single-file browser frontend.
+- [More projects by Auny](https://aunysillyme.dev): Open-source AI tools and web apps by AunySillyMe.

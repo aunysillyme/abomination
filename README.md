@@ -1,6 +1,6 @@
 # Abomination
 
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/aunysillyme-dev/abomination/badge)](https://scorecard.dev/viewer/?uri=github.com/aunysillyme-dev/abomination)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/aunysillyme/abomination/badge)](https://scorecard.dev/viewer/?uri=github.com/aunysillyme/abomination)
 
 An icebreaker that starts with an argument.
 
@@ -59,3 +59,21 @@ Made in a 30-minute live build window for **[Camp AI](https://campai.space)**, S
 Camp AI is run by Cortex Research Group: a theme drops, everyone builds against the clock, then everyone rates everyone. It is the reason this exists, and the 30 minutes is the point.
 
 Shout out to Mansa for running it: [@NFTmansa](https://x.com/NFTmansa) on X, [NFTcolumn](https://github.com/NFTcolumn) on GitHub. The platform itself is open source under MIT: [cortexresearch/camp-ai-platform](https://github.com/cortexresearch/camp-ai-platform).
+
+## Common questions
+
+### How do you play Abomination?
+
+Everyone joins a shared room on their own phone and privately submits their food crimes. An AI host reads the room out loud, calls out who stood alone, and everyone argues and votes in the live chat.
+
+### Does Abomination require an app download or account?
+
+No. It runs directly in mobile and desktop browsers at [aunysillyme.github.io/abomination](https://aunysillyme.github.io/abomination/) using a room link or code.
+
+### How many players work best for this icebreaker game?
+
+Abomination is designed for small to medium groups (friends, remote teams, or live streams) where everyone joins on their own screen simultaneously.
+
+### What tech stack does Abomination use?
+
+It is built as a zero-dependency single-file HTML/JS frontend hosted on GitHub Pages with a Cloudflare Worker coordinating real-time rooms and AI commentary.
